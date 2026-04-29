@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Study Helper AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Study Helper AI</h1>
+  <p class="owner">Developed by Hasnain Baqir and Abbas Naqvee</p>
+
+  <!-- INPUT -->
+  <input id="q" placeholder="Ask anything related to education..." />
+
+  <!-- LANGUAGE -->
+  <select id="lang">
+    <option value="english">English</option>
+    <option value="urdu">Urdu (Beta)</option>
+    <option value="roman">Roman Urdu (Beta)</option>
+    <option value="arabic">Arabic (Beta)</option>
+  </select>
+
+  <!-- STYLE -->
+  <select id="style">
+    <option value="short">Short (Short Answer)</option>
+    <option value="medium">Medium (Bullet Points)</option>
+    <option value="long">Long (Detailed Explanation)</option>
+  </select>
+
+  <button id="ask">Get Answer</button>
+
+  <!-- OUTPUT -->
+  <div class="output">
+    <pre id="out">Your answer will appear here...</pre>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
